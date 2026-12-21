@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jeremy Joseph, MD | Board-Certified Plastic Surgeon | Fort Worth, TX</title>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
         :root {
             --obsidian: #111822;
@@ -34,7 +34,6 @@
             -webkit-font-smoothing: antialiased;
         }
 
-        /* Hero Section */
         .hero {
             background: linear-gradient(135deg, var(--obsidian) 0%, var(--navy-soft) 100%);
             color: var(--white);
@@ -131,7 +130,6 @@
             background-color: rgba(212, 185, 130, 0.12);
         }
 
-        /* Main Container */
         .container {
             max-width: 960px;
             margin: -35px auto 60px;
@@ -147,7 +145,6 @@
             margin-bottom: 36px;
         }
 
-        /* Portrait & Bio Split */
         .bio-grid {
             display: grid;
             grid-template-columns: 280px 1fr;
@@ -168,6 +165,22 @@
             border: 1px solid var(--border-subtle);
             display: block;
             background-color: #ebe6de;
+        }
+
+        .portrait-placeholder {
+            width: 100%;
+            height: 360px;
+            border-radius: 2px;
+            border: 1px dashed var(--gold);
+            background-color: #faf6ef;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 24px;
+            color: var(--text-muted);
+            font-size: 13px;
         }
 
         .portrait-caption {
@@ -206,7 +219,6 @@
             color: var(--obsidian);
         }
 
-        /* Credential Highlight Strip */
         .credential-box {
             background-color: var(--cream);
             border-left: 3px solid var(--gold);
@@ -220,7 +232,6 @@
             color: var(--text-dark);
         }
 
-        /* Procedures Section */
         .section-header {
             text-align: center;
             max-width: 680px;
@@ -277,10 +288,6 @@
             gap: 10px 24px;
         }
 
-        .procedure-list.single-col {
-            grid-template-columns: 1fr;
-        }
-
         .procedure-list li {
             font-size: 14px;
             color: var(--text-dark);
@@ -297,7 +304,6 @@
             left: 0;
         }
 
-        /* Consultation & Location Card */
         .location-card {
             background: var(--obsidian);
             color: var(--white);
@@ -341,6 +347,49 @@
             letter-spacing: 1px;
         }
 
+        .social-section {
+            margin-top: 38px;
+            padding-top: 32px;
+            border-top: 1px solid rgba(212, 185, 130, 0.25);
+        }
+
+        .social-label {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            font-weight: 600;
+            display: block;
+            margin-bottom: 18px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .social-btn {
+            border: 1px solid rgba(212, 185, 130, 0.45);
+            background: rgba(255, 255, 255, 0.03);
+            color: var(--white);
+            text-decoration: none;
+            padding: 11px 20px;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            border-radius: 2px;
+            transition: all 0.25s ease;
+        }
+
+        .social-btn:hover {
+            background-color: var(--gold);
+            color: var(--obsidian);
+            border-color: var(--gold);
+        }
+
         footer {
             text-align: center;
             padding: 30px 20px 50px;
@@ -359,7 +408,7 @@
             .bio-grid, .procedures-grid, .procedure-list {
                 grid-template-columns: 1fr;
             }
-            .portrait-img {
+            .portrait-img, .portrait-placeholder {
                 height: 380px;
             }
         }
@@ -369,3 +418,127 @@
 
 <header class="hero">
     <div class="hero-inner">
+        <span class="eyebrow">Clearfork &bull; Fort Worth, Texas</span>
+        <h1>Jeremy Joseph, MD</h1>
+        <p class="subtitle">Refined Aesthetic &amp; Reconstructive Plastic Surgery</p>
+        <div class="board-badge">Board-Certified by the American Board of Plastic Surgery (ABPS)</div>
+        <div class="cta-group">
+            <a href="tel:8172903772" class="btn-primary">Call or Text (817) 290-3772</a>
+            <a href="#procedures" class="btn-secondary">Explore Procedures</a>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="card">
+        <div class="bio-grid">
+            <div class="portrait-wrapper">
+                <img src="headshot.jpg" alt="Jeremy Joseph, MD" class="portrait-img" onerror="this.style.display='none'; document.getElementById('photo-fallback').style.display='flex';">
+                <div id="photo-fallback" class="portrait-placeholder" style="display: none;">
+                    <strong>Portrait Ready</strong><br><br>
+                    Upload your photo to GitHub named <code>headshot.jpg</code> to display your portrait here.
+                </div>
+                <div class="portrait-caption">Jeremy Joseph, MS, MD<br>Plastic &amp; Reconstructive Surgeon</div>
+            </div>
+            <div>
+                <span class="eyebrow" style="color: var(--gold);">Bespoke Surgical Artistry</span>
+                <h2>Natural-Looking Results &amp; Uncompromising Care</h2>
+                <div class="gold-rule"></div>
+                <p>Dr. Jeremy Joseph is a Plastic and Reconstructive Surgeon in Fort Worth, Texas, dedicated to delivering refined, natural-looking surgical outcomes paired with genuine warmth and hospitality. Known for treating every patient with the utmost respect, honesty, and dignity, Dr. Joseph takes the time to listen closely to your goals and craft a personalized surgical plan tailored to your anatomy.</p>
+                <p>While Dr. Joseph maintains a <strong>special focus on aesthetic and reconstructive procedures of the face and neck</strong>, he is equally thorough and skilled across the full spectrum of <strong>breast surgery, body contouring, ultrasound-assisted skin tightening, and skin cancer reconstruction</strong>.</p>
+                <div class="credential-box">
+                    <p><strong>The Gold Standard in Board Certification:</strong> Dr. Joseph is Board-Certified by the <strong>American Board of Plastic Surgery (ABPS)</strong>, the <strong>only</strong> board recognized by the American Board of Medical Specialties (ABMS) to certify physicians in the comprehensive specialty of Plastic Surgery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="card" id="procedures">
+        <div class="section-header">
+            <span class="eyebrow" style="color: var(--gold);">Surgical &amp; Non-Surgical Offerings</span>
+            <h2>Comprehensive Procedures</h2>
+            <div class="gold-rule"></div>
+            <p>Every procedure is performed with meticulous attention to detail, structural harmony, and patient safety.</p>
+        </div>
+
+        <div class="procedures-grid">
+            <div class="procedure-category featured">
+                <span class="category-tag">Primary Specialty Focus</span>
+                <h3>Aesthetic &amp; Reconstructive Face &amp; Neck</h3>
+                <ul class="procedure-list">
+                    <li>Facelift &amp; Necklift</li>
+                    <li>Browlift</li>
+                    <li>Scalp &amp; Hairline Advancement</li>
+                    <li>Upper &amp; Lower Blepharoplasty</li>
+                    <li>Lip Lift</li>
+                    <li>Buccal Fat Removal</li>
+                    <li>Facial Fat Grafting</li>
+                    <li>Otoplasty (Ear Correction)</li>
+                    <li>Ear Lobule Reduction</li>
+                    <li>Split Ear Lobule Repair</li>
+                    <li>Neurotoxin Injections (Including Botox)</li>
+                    <li>Dermal Fillers</li>
+                </ul>
+            </div>
+
+            <div class="procedure-category">
+                <span class="category-tag">Sculpted Proportion</span>
+                <h3>Breast &amp; Body Contouring</h3>
+                <ul class="procedure-list" style="grid-template-columns: 1fr;">
+                    <li>Breast Augmentation</li>
+                    <li>Breast Lift (Mastopexy)</li>
+                    <li>Breast Reduction</li>
+                    <li>Mommy Makeover</li>
+                    <li>Tummy Tuck (Abdominoplasty)</li>
+                    <li>Brachioplasty (Arm Lift)</li>
+                    <li>Thigh Lift</li>
+                </ul>
+            </div>
+
+            <div class="procedure-category">
+                <span class="category-tag">Precision Tightening &amp; Restoration</span>
+                <h3>Ultrasound Liposuction &amp; Reconstruction</h3>
+                <ul class="procedure-list" style="grid-template-columns: 1fr;">
+                    <li>Ultrasound-Assisted Liposuction for Skin Tightening (Neck, Abdomen, Bra Rolls, Back, Arms, and Thighs)</li>
+                    <li>Skin Cancer Resection (Melanoma, Basal Cell, and Squamous Cell Carcinoma)</li>
+                    <li>Sentinel Lymph Node Biopsy (When Indicated)</li>
+                    <li>Complex Facial &amp; Anatomic Reconstruction</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="location-card">
+        <span class="eyebrow">Private Consultations</span>
+        <h2>Begin Your Consultation in Clearfork</h2>
+        <div class="gold-rule" style="margin: 0 auto 24px;"></div>
+        <p>To schedule a private aesthetic or reconstructive consultation with Dr. Joseph, please call or text our office directly.</p>
+        <address class="address-block">
+            <strong>Clearfork Plastic Surgery</strong><br>
+            5825 Edwards Ranch Rd, Suite 201<br>
+            Fort Worth, TX 76109<br><br>
+            <a href="tel:8172903772" class="phone-link">(817) 290-3772</a>
+        </address>
+        <a href="tel:8172903772" class="btn-primary">Schedule Your Visit</a>
+
+        <div class="social-section">
+            <span class="social-label">Connect With @JeremyJosephMD</span>
+            <div class="social-links">
+                <a href="https://share.google/WfW3te3H9rdWvU1Q1" target="_blank" rel="noopener" class="social-btn">Google</a>
+                <a href="https://www.instagram.com/JeremyJosephMD/" target="_blank" rel="noopener" class="social-btn">Instagram</a>
+                <a href="https://www.youtube.com/@JeremyJosephMD" target="_blank" rel="noopener" class="social-btn">YouTube</a>
+                <a href="https://paage.com/JeremyJosephMD" target="_blank" rel="noopener" class="social-btn">Paage</a>
+                <a href="https://www.tiktok.com/@JeremyJosephMD" target="_blank" rel="noopener" class="social-btn">TikTok</a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    &copy; 2026 Jeremy Joseph, MD. All Rights Reserved. | Clearfork &bull; Fort Worth, Texas
+</footer>
+
+</body>
+</html>
