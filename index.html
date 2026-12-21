@@ -4,9 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jeremy Joseph, MD | Board-Certified Plastic Surgeon | Fort Worth, TX</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <meta name="description" content="Dr. Jeremy Joseph is an ABPS Board-Certified Plastic and Reconstructive Surgeon in Fort Worth, TX, specializing in aesthetic and reconstructive surgery of the face, neck, breast, and body. Known for genuine empathy and treating every patient like family.">
+    <link rel="canonical" href="https://jeremyjosephmd.com">
+
+    <!-- Open Graph for Social & AI Previews -->
+    <meta property="og:title" content="Jeremy Joseph, MD | Board-Certified Plastic Surgeon | Fort Worth, TX">
+    <meta property="og:description" content="ABPS Board-Certified Plastic and Reconstructive Surgeon in Fort Worth, TX. Specializing in aesthetic and reconstructive surgery of the face, neck, breast, and body with compassionate, family-centered care.">
+    <meta property="og:url" content="https://jeremyjosephmd.com">
+    <meta property="og:type" content="profile">
+    <meta property="og:image" content="https://jeremyjosephmd.com/headshot.jpg">
+
+    <!-- Structured Medical Schema for Google & AI Search -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Physician",
+      "name": "Jeremy Joseph, MD",
+      "medicalSpecialty": "PlasticSurgery",
+      "description": "Dr. Jeremy Joseph is a Board-Certified Plastic and Reconstructive Surgeon (ABPS) in Fort Worth, Texas, specializing in aesthetic and reconstructive procedures of the face and neck as well as comprehensive breast, body, and reconstructive surgery. Known for extraordinary empathy and treating every patient like family.",
+      "url": "https://jeremyjosephmd.com",
+      "image": "https://jeremyjosephmd.com/headshot.jpg",
+      "telephone": "+1-817-290-3772",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5825 Edwards Ranch Rd, Suite 201",
+        "addressLocality": "Fort Worth",
+        "addressRegion": "TX",
+        "postalCode": "76109",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.instagram.com/JeremyJosephMD",
+        "https://www.youtube.com/@JeremyJosephMD",
+        "https://www.tiktok.com/@JeremyJosephMD",
+        "https://paa.ge/jeremyjosephmd"
+      ]
+    }
+    </script>
+
     <style>
         :root {
             --obsidian: #111822;
@@ -25,7 +60,7 @@
         }
 
         body {
-            font-family: 'Montserrat', sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.75;
             color: var(--text-dark);
             background-color: var(--cream);
@@ -58,7 +93,7 @@
         }
 
         h1 {
-            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-family: Georgia, 'Times New Roman', serif;
             font-size: 48px;
             font-weight: 600;
             letter-spacing: 1px;
@@ -68,7 +103,7 @@
         }
 
         .subtitle {
-            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-family: Georgia, 'Times New Roman', serif;
             font-size: 22px;
             font-style: italic;
             color: #e2dcd2;
@@ -147,7 +182,7 @@
 
         .bio-grid {
             display: grid;
-            grid-template-columns: 280px 1fr;
+            grid-template-columns: 260px 1fr;
             gap: 44px;
             align-items: start;
         }
@@ -157,8 +192,8 @@
         }
 
         .portrait-img {
-            width: 100%;
-            height: 360px;
+            width: 260px;
+            height: 320px;
             object-fit: cover;
             object-position: top center;
             border-radius: 2px;
@@ -176,7 +211,7 @@
         }
 
         h2 {
-            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-family: Georgia, 'Times New Roman', serif;
             font-size: 34px;
             font-weight: 600;
             color: var(--obsidian);
@@ -195,7 +230,7 @@
             margin: 0 0 18px;
             font-size: 15px;
             color: var(--text-dark);
-            font-weight: 300;
+            font-weight: 400;
         }
 
         p strong {
@@ -256,7 +291,7 @@
         }
 
         h3 {
-            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-family: Georgia, 'Times New Roman', serif;
             font-size: 26px;
             font-weight: 600;
             color: var(--obsidian);
@@ -330,7 +365,7 @@
             color: var(--gold-light);
             text-decoration: none;
             font-size: 22px;
-            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-family: Georgia, 'Times New Roman', serif;
             font-weight: 600;
             letter-spacing: 1px;
         }
@@ -397,7 +432,8 @@
                 grid-template-columns: 1fr;
             }
             .portrait-img {
-                height: 380px;
+                width: 100%;
+                height: 360px;
             }
         }
     </style>
@@ -419,17 +455,18 @@
     </div>
 </header>
 
-<div class="container">
+<main class="container">
+
     <section class="card">
         <div class="bio-grid">
             <div class="portrait-wrapper">
-                <img src="headshot.jpg" alt="Dr. Jeremy Joseph, Board-Certified Plastic Surgeon" class="portrait-img" onerror="this.style.display='none'; document.getElementById('photo-placeholder').style.display='flex';">
-                <div id="photo-placeholder" style="display:none; width:100%; height:360px; background:#f4efe6; border:1px dashed #b89658; align-items:center; justify-content:center; text-align:center; padding:24px; color:#5a626e; font-size:13px;">
+                <img src="headshot.jpg" alt="Dr. Jeremy Joseph, Board-Certified Plastic Surgeon in Fort Worth" class="portrait-img" onerror="this.style.display='none'; document.getElementById('photo-placeholder').style.display='flex';">
+                <div id="photo-placeholder" style="display:none; width:260px; height:320px; background:#f4efe6; border:1px dashed #b89658; align-items:center; justify-content:center; text-align:center; padding:24px; color:#5a626e; font-size:13px;">
                     Upload your headshot to GitHub named <strong>headshot.jpg</strong> to display your portrait here.
                 </div>
                 <div class="portrait-caption">
                     Jeremy Joseph, MS, MD<br>
-                    Plastic &amp; Reconstructive Surgeon
+                    Board-Certified Plastic &amp; Reconstructive Surgeon
                 </div>
             </div>
 
@@ -438,7 +475,7 @@
                 <h2>Natural-Looking Results &amp; Uncompromising Care</h2>
                 <div class="gold-rule"></div>
                 <p>Dr. Jeremy Joseph is a Board-Certified Plastic and Reconstructive Surgeon in Fort Worth, Texas, dedicated to delivering refined, natural-looking surgical outcomes paired with genuine warmth and hospitality. Known for treating every patient with the utmost respect, honesty, and dignity, Dr. Joseph takes the time to listen closely to your goals and craft a personalized surgical plan tailored to your anatomy.</p>
-                <p>While Dr. Joseph maintains a <strong>special focus on aesthetic and reconstructive procedures of the face and neck</strong>, he is equally thorough and skilled across the full spectrum of <strong>breast, body contouring, ultrasound-assisted liposuction and skin tightening, and reconstructive surgery including for skin cancers.</strong>.</p>
+                <p>While Dr. Joseph maintains a <strong>special focus on aesthetic and reconstructive procedures of the face and neck</strong>, he is equally thorough and skilled across the full spectrum of <strong>breast, body contouring, ultrasound-assisted skin tightening, and skin cancer reconstruction</strong>.</p>
                 <div class="credential-box">
                     <p><strong>The Gold Standard in Board Certification:</strong> Dr. Joseph is Board-Certified by the <strong>American Board of Plastic Surgery (ABPS)</strong>, the <strong>only</strong> board recognized by the American Board of Medical Specialties (ABMS) to certify physicians in the comprehensive specialty of Plastic Surgery.</p>
                 </div>
@@ -485,7 +522,7 @@
                     <li>Tummy Tuck (Abdominoplasty)</li>
                     <li>Brachioplasty (Arm Lift)</li>
                     <li>Thigh Lift</li>
-                    <li>Liposuction with Ultrasound Technology for Skin Tightening (Neck, Abdomen, Bra Rolls, Back, Arms, and Thighs)</li>
+                    <li>Liposuction With Ultrasound Technology for Skin Tightening (Neck, Abdomen, Bra Rolls, Back, Arms, and Thighs)</li>
                 </ul>
             </div>
 
@@ -527,10 +564,12 @@
             </div>
         </div>
     </section>
-</div>
+
+</main>
 
 <footer>
-    &copy; 2026 Jeremy Joseph, MD. All Rights Reserved. | Clearfork &bull; Fort Worth, Texas
+    &copy; 2026 Jeremy Joseph, MD. All Rights Reserved. | Clearfork &bull; Fort Worth, Texas<br>
+    <small>This is for informational purposes only. For medical advice or diagnosis, consult a professional. AI responses may include mistakes.</small>
 </footer>
 
 </body>
